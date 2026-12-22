@@ -9,7 +9,6 @@ Canonical AI routing:
 GitHub Issue/PR entry never bypasses this route; use GitHub records only, no auto-discovery; legacy contexts are migration-only.
 Canonical root: ~/Desktop/WORK
 <!-- ai-workflow:agents-routing:end -->
-
 ## Documentation
 
 - User documentation contract: `workflow-policy`.
