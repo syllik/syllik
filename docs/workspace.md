@@ -8,6 +8,7 @@ The canonical local root is `~/Desktop/WORK`.
 
 - `profile/`
   - [`syllik/`](https://github.com/syllik/syllik)
+  - [`syllik.dev/`](https://github.com/syllik/syllik.dev)
 - `personal/`
   - [`life-ops/`](https://github.com/syllik/life-ops)
   - [`life-ops-bot/`](https://github.com/syllik/life-ops-bot) — archived; merged into `life-ops/bot/` on 2026-10-22; excluded from executable AI routing
