@@ -8,7 +8,7 @@ I've been around computers since I was three: taking them apart, fixing them, bu
 
 ## What I'm building
 
-| | |
+| Project | What it is |
 | --- | --- |
 | **[ChipIn](https://chipin.one)** | An app for splitting bills with friends, on trips and at home. Co-founder. |
 | **[The Library We Built](https://github.com/syllik/the-library-we-built)** | A short manifesto about artificial intelligence in 100 languages. Native speakers are welcome to [check a translation](https://github.com/syllik/the-library-we-built/issues/3). |
