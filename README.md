@@ -10,13 +10,13 @@ I've been around computers since I was three: taking them apart, fixing them, bu
 
 | Project | What it is |
 | --- | --- |
-| **[ChipIn](https://chipin.one)** | An app for splitting bills with friends, on trips and at home. Co-founder. |
+| **[ChipIn](https://chipin.one)** | An app for splitting bills with friends, on trips and at home. I'm a co-founder. |
 | **[The Library We Built](https://github.com/syllik/the-library-we-built)** | A short manifesto about artificial intelligence in 100 languages. Native speakers are welcome to [check a translation](https://github.com/syllik/the-library-we-built/issues/3). |
 | **[The Goodness](https://www.youtube.com/@plainsight37)** | My YouTube channel: videos and sound. |
 
 ## Away from the keyboard
 
-Traveling and getting to know people, machines and how they work, markets and macroeconomics.
+I like traveling and meeting people, learning how machines work, and following markets and macroeconomics.
 
 ## Get in touch
 
