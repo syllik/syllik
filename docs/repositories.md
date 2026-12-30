@@ -9,6 +9,7 @@ AI routing state live in
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Profile and workspace navigation | [syllik/syllik](https://github.com/syllik/syllik) | `profile/syllik` | Public | `master` | `master` | Managed | Active | Not archived |
 | Personal website | [syllik/syllik.dev](https://github.com/syllik/syllik.dev) | `profile/syllik.dev` | 🔒 Private | `master` | `master` | Managed | Active | Not archived |
+| AI manifesto in 100 languages | [syllik/the-library-we-built](https://github.com/syllik/the-library-we-built) | `profile/the-library-we-built` | Public | `master` | `master` | Managed | Onboarding | Not archived |
 | Personal tasks, plans, research and reminders; Telegram bot in `bot/` | [syllik/life-ops](https://github.com/syllik/life-ops) | `personal/life-ops` | 🔒 Private | `master` | `master` | Managed | Active | Not archived |
 | Telegram interface for Life Ops | [syllik/life-ops-bot](https://github.com/syllik/life-ops-bot) | `personal/life-ops-bot` | Public | `master` | — | Not registered | Merged into `syllik/life-ops` | Archived |
 | ChipIn web frontend | [ChipIn-one/chipin-frontend](https://github.com/ChipIn-one/chipin-frontend) | `products/chipin/chipin-frontend` | Public | `master` | `master` | Managed | Active | Not archived |
