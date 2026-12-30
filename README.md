@@ -1,27 +1,29 @@
-# Syllik
+# Mikhail Douhun
 
-Human Being · Cosmopolitan · Architect
+**Human Being · Cosmopolitan · Architect**
 
-I'm Mikhail Douhun. I've been around computers since I was three: taking them apart, fixing them, building them. Today I design and build software and tools, with a focus on simplicity, usability, and maintainable systems.
+I've been around computers since I was three: taking them apart, fixing them, building them. Today I design and build web products, mostly in fintech and crypto, and I like systems that stay simple as they grow.
 
-## What I love
+`TypeScript` `React` `Playwright` `Vitest` `Linux`
 
-- Learning.
-- Traveling, exploring the world, and getting to know people.
-- Machines and how they work.
-- Systems that stay simple as they grow.
-- Markets and macroeconomics.
-- Making videos and sound: [The Goodness](https://www.youtube.com/@plainsight37).
+## What I'm building
 
-## Elsewhere
+| Project | What it is |
+| --- | --- |
+| **[ChipIn](https://chipin.one)** | An app for splitting bills with friends, on trips and at home. I'm a co-founder. |
+| **[The Library We Built](https://github.com/syllik/the-library-we-built)** | A short manifesto about artificial intelligence in 100 languages. Native speakers are welcome to [check a translation](https://github.com/syllik/the-library-we-built/issues/3). |
+| **[The Goodness](https://www.youtube.com/@plainsight37)** | My YouTube channel: videos and sound. |
 
-[LinkedIn](https://www.linkedin.com/in/syllik/) · [YouTube](https://www.youtube.com/@plainsight37) · [Instagram](https://www.instagram.com/fly_lume/) · [syllik@gmail.com](mailto:syllik@gmail.com)
+## Away from the keyboard
 
-## Documentation
+I like traveling and meeting people, learning how machines work, and following markets and macroeconomics.
 
-- [Workspace documentation](docs/README.md)
-- [Workspace layout](docs/workspace.md)
+## Get in touch
 
-## Support
+I'm open to contract work: [syllik@gmail.com](mailto:syllik@gmail.com).
 
-If something I've built is useful to you and you'd like to support my work: [Support my work](SUPPORT.md).
+If something I've built is useful to you, you can [support my work](SUPPORT.md).
+
+---
+
+<sub>How my repositories are organized: [documentation](docs/README.md) · [workspace layout](docs/workspace.md)</sub>
