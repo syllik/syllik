@@ -11,11 +11,8 @@ The canonical local root is `~/Desktop/WORK`.
   - [`syllik.dev/`](https://github.com/syllik/syllik.dev)
   - [`the-library-we-built/`](https://github.com/syllik/the-library-we-built)
 - `personal/`
-  - [`life-ops/`](https://github.com/syllik/life-ops)
-  - [`life-ops-bot/`](https://github.com/syllik/life-ops-bot) — archived; merged into `life-ops/bot/` on 2026-10-22; excluded from executable AI routing
+  - [`life-ops-bot/`](https://github.com/syllik/life-ops-bot) — archived; excluded from executable AI routing
 - `products/`
-  - [`Zero-Touch-DCA/`](https://github.com/syllik/Zero-Touch-DCA) — private portfolio/DCA product, managed by canonical AI workflow
-  - [`translation-core/`](https://github.com/syllik/translation-core) — private translation product, onboarding to canonical AI workflow
   - `chipin/`
     - [`chipin-frontend/`](https://github.com/ChipIn-one/chipin-frontend)
     - [`chipin-backend/`](https://github.com/ChipIn-one/chipin-backend)
