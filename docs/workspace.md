@@ -37,6 +37,6 @@ archived code, resolve its
 
 Add a new project only after an explicit user decision. Create or move one
 independent repository into a purpose-first leaf directory, verify its
-canonical `origin`, branch and clean status, then add its record to
-`workspace.yaml` in `syllik/ai-workflow`. Do not merge Git histories,
+canonical `origin`, branch and clean status, then, for a public
+project, add its record to `workspace.yaml` in `syllik/ai-workflow`. Do not merge Git histories,
 create a monorepo or add a submodule.
