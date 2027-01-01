@@ -4,35 +4,11 @@
 
 The canonical local root is `~/Desktop/WORK`.
 
-## Workspace tree
+## Projects
 
-- `profile/`
-  - [`syllik/`](https://github.com/syllik/syllik)
-  - [`syllik.dev/`](https://github.com/syllik/syllik.dev)
-  - [`the-library-we-built/`](https://github.com/syllik/the-library-we-built)
-- `personal/`
-  - [`life-ops-bot/`](https://github.com/syllik/life-ops-bot) — archived; excluded from executable AI routing
-- `products/`
-  - `chipin/`
-    - [`chipin-frontend/`](https://github.com/ChipIn-one/chipin-frontend)
-    - [`chipin-backend/`](https://github.com/ChipIn-one/chipin-backend)
-    - [`chipin-knowledge-base/`](https://github.com/ChipIn-one/chipin-knowledge-base)
-    - [`.github/`](https://github.com/ChipIn-one/.github)
-- `tools/`
-  - `ai/`
-    - [`chatgpt-archive-cleanup/`](https://github.com/syllik/chatgpt-archive-cleanup) — archived on 2026-10-22; excluded from executable AI routing
-    - [`codex-local-runner-archive/`](https://github.com/syllik/codex-local-runner-archive) — archived MIT reference for Deep Dark Factory; excluded from executable AI routing
-  - `content/`
-    - [`youtube-metadata-translator/`](https://github.com/syllik/youtube-metadata-translator)
-- `infrastructure/`
-  - `ai/`
-    - [`deep-dark-factory/`](https://github.com/syllik/deep-dark-factory)
-- `workflows/`
-  - `ai/`
-    - [`ai-workflow/`](https://github.com/syllik/ai-workflow)
-- `guides/`
-  - `git/`
-    - [`gpg-signed-commits/`](https://github.com/syllik/gpg-signed-commits)
+The list of projects is in
+[`projects/index.md`](https://github.com/syllik/ai-workflow/blob/master/projects/index.md)
+of `syllik/ai-workflow`, generated from `workspace.yaml`. Archived repositories are in [repositories.md](repositories.md).
 
 ## Structure rules
 
@@ -49,8 +25,8 @@ The canonical local root is `~/Desktop/WORK`.
 ## Retired runner
 
 The former `tools/ai/codex-local-runner` checkout and local runtime were removed
-on 2026-10-10. Its private original repository is archived. The public source
-archive above preserves unfinished work and
+on 2026-10-10. Its private original repository is archived. The public
+[source archive](https://github.com/syllik/codex-local-runner-archive) preserves unfinished work and
 [reuse lessons](https://github.com/syllik/codex-local-runner-archive/blob/master/docs/DDF-LESSONS.md)
 for Deep Dark Factory; it is not an active workspace execution target.
 `codex-local-runner-control` was already deleted on 2026-09-06. Before reusing
@@ -61,6 +37,6 @@ archived code, resolve its
 
 Add a new project only after an explicit user decision. Create or move one
 independent repository into a purpose-first leaf directory, verify its
-canonical `origin`, branch and clean status, then update this workspace
-document and the repository registry together. Do not merge Git histories,
+canonical `origin`, branch and clean status, then, for a public
+project, add its record to `workspace.yaml` in `syllik/ai-workflow`. Do not merge Git histories,
 create a monorepo or add a submodule.
