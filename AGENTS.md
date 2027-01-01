@@ -12,4 +12,4 @@ Canonical root: ~/Desktop/WORK
 ## Documentation
 
 - User documentation contract: `workflow-policy`.
-- Adding a project requires a same-change update to `docs/workspace.md` and `docs/repositories.md`. Do not add semantic emoji section markers to those files or to this `AGENTS.md`.
+- The project list is `projects/index.md` in `syllik/ai-workflow`; `docs/workspace.md` and `docs/repositories.md` link to it and do not repeat it. Do not add semantic emoji section markers to those files or to this `AGENTS.md`.

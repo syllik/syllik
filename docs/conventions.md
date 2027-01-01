@@ -4,8 +4,8 @@
 - Top-level workspace categories are purpose-first.
 - Every leaf directory name matches its repository name.
 - Private repositories are marked `🔒 Private`.
-- Adding a project requires updates to profile navigation, `workspace.md` and
-  the repository registry.
+- The project list is `projects/index.md` in `syllik/ai-workflow`; the pages here
+  link to it and do not repeat it.
 - Documentation filenames and technical identifiers use English.
 - Semantic emoji are navigation markers in user-facing product guides only.
   Do not add them to workspace registry pages (`docs/workspace.md`,
